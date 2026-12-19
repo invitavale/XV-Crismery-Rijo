@@ -1,314 +1,482 @@
 <!DOCTYPE html>
-<html lang="es" class="js">
+<html lang="es" class="intro-lock">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Revelación de Género · Baby Torres Rosario</title>
-  <meta name="description" content="¿Niño o niña? Domingo 10 de enero de 2027 · 3:00 p. m. · Hacienda Campo Grande, Santiago de los Caballeros.">
-  <meta name="theme-color" content="#f6f0e6">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crismery Rijo - Mis XV Años</title>
+    <meta name="claude:search" content="Invitación digital de quince años con portada animada, contador regresivo, galería de fotos, código de vestimenta en colores pasteles, sección de regalos y confirmación de asistencia. Estilo romántico en rosa y crema con flores y mariposas. También llamada invitación de XV o quinceañera.">
+    <meta name="description" content="Te invito a celebrar mis XV años. Sábado 16 de enero, 3:00 p.m.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Invitavale">
+    <meta property="og:locale" content="es_DO">
+    <meta property="og:url" content="https://invitavale.com/XV-Crismery-Rijo/">
+    <meta property="og:title" content="Mis XV Años · Crismery Rijo">
+    <meta property="og:description" content="Te invito a celebrar mis XV años. Sábado 16 de enero, 3:00 p.m. 💖">
+    <meta property="og:image" content="https://invitavale.com/XV-Crismery-Rijo/portada-preview.jpg">
+    <meta property="og:image:secure_url" content="https://invitavale.com/XV-Crismery-Rijo/portada-preview.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Crismery Rijo con su vestido de XV años">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://invitavale.com/XV-Crismery-Rijo/portada-preview.jpg">
+    <link rel="preload" as="image" href="intro-poster.jpg">
+    <link rel="preload" as="image" href="foto0.jpg">
+    <link rel="preload" as="image" href="mariposa.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="CCSB.css?v=32">
+    <script src="https://cdn.lordicon.com/lordicon.js"></script>
+    <style>
+        /* Carrusel: 3 imágenes simultáneamente con foto central destacada */
+        .carousel-track-container {
+            overflow: hidden;
+            width: 100%;
+            position: relative;
+        }
+        .carousel-track {
+            display: flex;
+            transition: transform 0.5s ease;
+            width: 100%;
+            overflow: visible;
+        }
+        .carousel-item {
+            flex: 0 0 33.333%; /* 3 imágenes por fila en PC */
+            box-sizing: border-box;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 0; /* usamos gap del track para separación */
+        }
+        .carousel-item img {
+            display: block;
+            width: auto;
+            height: auto;
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+            border-radius: 0;
+            box-shadow: 0 10px 24px rgba(169,95,115,0.35);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
 
-  <!-- Vista previa al compartir el link (cambia la URL si el repo tiene otro nombre) -->
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Revelación de Género · Baby Torres Rosario">
-  <meta property="og:description" content="¿Niño o niña? 💙💗 Domingo 10 de enero de 2027 · 3:00 p. m. · Hacienda Campo Grande, Santiago de los Caballeros. ¡Te esperamos!">
-  <meta property="og:url" content="http://invitavale.com/Baby-Torres-Rosario/">
-  <meta property="og:site_name" content="Invitavale">
-  <meta property="og:locale" content="es_DO">
-  <meta property="og:image" content="http://invitavale.com/Baby-Torres-Rosario/assets/portada-preview.jpg">
-  <meta property="og:image:secure_url" content="https://invitavale.com/Baby-Torres-Rosario/assets/portada-preview.jpg">
-  <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:alt" content="Revelación de género de Baby Torres Rosario">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="http://invitavale.com/Baby-Torres-Rosario/assets/portada-preview.jpg">
-  <link rel="canonical" href="http://invitavale.com/Baby-Torres-Rosario/">
+        /* Marco tipo polaroid ajustado al tamaño real de cada foto:
+           delgado en los tres lados y un poco más grueso en la base. */
+        .framed-photo {
+            width: auto !important;
+            height: auto !important;
+            max-width: 100% !important;
+            max-height: 100% !important;
+            box-sizing: border-box !important;
+            margin: 0 auto;
+            object-fit: contain !important;
+            background: #A95F73 !important;
+            border: 6px solid #A95F73 !important;
+            border-bottom-width: 20px !important;
+        }
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
+        @media (min-width: 769px) {
+            .carousel-item.is-center .framed-photo {
+                transform: scale(1.12) rotate(-0.2deg);
+                box-shadow: 0 34px 68px rgba(201,168,93,0.45);
+            }
+        }
+        
+        /* Mobile: una imagen centrada */
+        @media (max-width: 768px) {
+            .carousel-item {
+                flex: 0 0 100% !important; /* 1 imagen por vista en móvil */
+                padding: 0 6px !important;
+                height: 380px !important;
+                display: flex !important;
+                justify-content: center !important;
+                align-items: center !important;
+            }
+            .carousel-item img {
+                width: auto !important;
+                height: auto !important;
+                max-width: 100% !important;
+                max-height: 380px !important;
+                object-fit: contain !important;
+                transform: none !important;
+            }
+            .framed-photo {
+                border-width: 4px !important;
+                border-bottom-width: 14px !important;
+            }
+            
+            .carousel-track-container {
+                height: auto !important;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .carousel-item img {
+                width: auto !important;
+                height: auto !important;
+                max-width: 100% !important;
+                max-height: 320px !important;
+                object-fit: contain !important;
+                border-radius: 0;
+                transform: none !important;
+            }
+            .framed-photo {
+                border-width: 3px !important;
+                border-bottom-width: 10px !important;
+            }
+            
+            .carousel-item {
+                flex: 0 0 100% !important;
+                padding: 0 8px !important;
+                height: 320px !important;
+            }
+            
+            .carousel-track-container {
+                height: auto !important;
+            }
+        }
+        .carousel-container {
+            position: relative;
+            width: 100%;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .carousel-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: #fff;
+            border: none;
+            font-size: 2rem;
+            cursor: pointer;
+            z-index: 2;
+            padding: 0 10px;
+            border-radius: 50%;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
 
-  <link rel="preload" href="assets/intro.mp4" as="video" type="video/mp4">
-  <link rel="stylesheet" href="estilos.css">
+        /* Ajuste temporal: mantener altura visible sin tocar el attachment */
+        @media (min-width: 1025px) {
+            .hero-section {
+                background-image: url('foto0.jpg') !important;
+            }
+        }
+
+    </style>
 </head>
 <body>
-
-  <!-- Música (se activa con el primer toque) -->
-  <audio id="musica" src="assets/youll-be-in-my-heart.mp3" preload="auto" loop></audio>
-
-  <!-- ============ ESCENA 1: SOBRE (video) + CARTA ============ -->
-  <section id="escenaSobre" class="escena activa" aria-label="Abrir invitación">
-    <div class="fondo-difuso" aria-hidden="true"></div>
-
-    <div class="marco-video">
-      <video id="videoSobre" src="assets/intro.mp4" poster="assets/intro-inicio.jpg"
-             muted playsinline webkit-playsinline preload="auto"></video>
-
-      <!-- Botón inicial sobre el sello -->
-      <button id="btnAbrir" class="btn-abrir" type="button" aria-label="Toca para abrir la invitación">
-        <span class="anillo"></span><span class="anillo r2"></span>
-      </button>
-      <p id="pistaAbrir" class="pista-abrir">Toca el sello para abrir</p>
-
-      <!-- Nombres de los papás (aparecen durante el video) -->
-      <div id="padresVideo" class="padres-video" aria-hidden="true">
-        <span class="pv-eyebrow">Con amor, sus padres</span>
-        <span class="pv-nombres"><span>Maria Rosario</span> <em>&amp;</em> <span>Erick Torres</span></span>
-      </div>
-
-      <!-- Polvo mágico que sale del sello -->
-      <div id="polvo" class="polvo" aria-hidden="true"></div>
-
-      <!-- Contenido que se escribe dentro de la carta -->
-      <div id="carta" class="carta" aria-live="polite">
-        <div id="pasoEntrar" class="paso">
-          <p class="carta-eyebrow">Tienes una</p>
-          <h1 class="carta-titulo">Invitación</h1>
-          <p class="carta-sub">muy especial esperándote</p>
-          <span class="carta-linea"></span>
-          <p class="carta-frase">
-            Un pequeño milagro viene en camino y ya llena nuestro corazón de amor.
-            <em>¿Será niño o niña?</em>
-          </p>
-          <button id="btnEntrar" class="btn-entrar" type="button">Abrir invitación</button>
+    <div class="main-center">
+        <!-- Intro: video de la puerta. Al tocarlo arranca todo (video + música) -->
+        <div id="introVideo" class="intro-video" role="button" tabindex="0"
+             aria-label="Toca para abrir la invitación de Crismery Rijo">
+            <video id="doorVideo" poster="intro-poster.jpg"
+                   playsinline webkit-playsinline preload="auto">
+                <source src="intro.mp4" type="video/mp4">
+                <source src="intro.webm" type="video/webm">
+            </video>
+            <div class="intro-light"></div>
+            <button class="intro-hint" type="button" tabindex="-1">
+                <span class="intro-play" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>
+                </span>
+                Toca para abrir
+            </button>
         </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- ============ ESCENA 2: BIENVENIDA ============ -->
-  <section id="escenaBienvenida" class="escena" aria-label="Bienvenida">
-    <div class="velo"></div>
-    <div class="destellos" id="destellos" aria-hidden="true"></div>
-    <div class="bienvenida-texto">
-      <img class="bv-osito" src="assets/osito-pregunta.webp" alt="" aria-hidden="true">
-      <h2 class="bv-titulo" id="bvTitulo">Bienvenidos a mi revelación</h2>
-      <p class="bv-frase" id="bvFrase">pronto sabré lo que soy…</p>
-      <div class="bv-firma">
-        <span class="corazon">♥</span>
-        <p class="bv-baby">Baby Torres Rosario</p>
-        <span class="corazon">♥</span>
-      </div>
-    </div>
-  </section>
+        <!-- Música de fondo -->
+        <audio id="bgMusic" src="musica.mp3" loop preload="auto"></audio>
 
-  <!-- ============ ESCENA 3: INVITACIÓN ============ -->
-  <main id="invitacion" class="invitacion" aria-label="Invitación">
-
-    <!-- ---------- PORTADA ---------- -->
-    <section class="portada">
-      <div class="portada-contenido">
-        <img class="portada-osito" src="assets/osito-sobre.webp" alt="" aria-hidden="true">
-        <p class="eyebrow">¡Estás invitado!</p>
-        <h1 class="portada-titulo">Gender <span>Reveal</span></h1>
-        <p class="portada-texto">
-          Ven a compartir este momento tan especial y descubre si nuestro bebé llegará vestido de
-          <span class="t-azul">azul</span> o de <span class="t-rosa">rosa</span>.
-        </p>
-
-        <div class="fecha-portada" aria-label="Domingo 10 de enero de 2027">
-          <span class="fp-lado">Domingo</span>
-          <span class="fp-dia">10</span>
-          <span class="fp-lado">Enero</span>
+        <!-- Reproductor de música -->
+        <div id="musicPlayer" class="music-player" style="display: none;">
+            <button id="musicToggle" class="music-button modern-icon" title="Reproducir/Pausar música">
+                <svg id="volumeIcon" width="20" height="20" viewBox="0 0 24 24" fill="none">
+                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" fill="#A95F73" stroke="#fff" stroke-width="1"></polygon>
+                    <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.08" stroke="#A95F73" stroke-width="2"></path>
+                    <circle cx="6.5" cy="12" r="1" fill="#D98FA3"/>
+                </svg>
+            </button>
         </div>
-        <p class="fp-anio">2027 · 3:00 p. m.</p>
-        <p class="portada-baby">Baby Torres Rosario</p>
-        <div class="portada-padres">
-          <span class="pp-eyebrow">Con amor, sus padres</span>
-          <span class="pp-nombres"><span>Maria Rosario</span> <em>&amp;</em> <span>Erick Torres</span></span>
-        </div>
-      </div>
-      <a href="#conteo" class="bajar" aria-label="Ver más">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-      </a>
-    </section>
 
-    <!-- ---------- CONTEO REGRESIVO ---------- -->
-    <section id="conteo" class="seccion rev">
-      <p class="eyebrow">Falta muy poco</p>
-      <h2 class="titulo-seccion">Cuenta regresiva</h2>
-      <div class="conteo" id="conteoCaja">
-        <div class="c-item"><span class="c-num" id="cDias">00</span><span class="c-lbl">Días</span></div>
-        <div class="c-item"><span class="c-num" id="cHoras">00</span><span class="c-lbl">Horas</span></div>
-        <div class="c-item"><span class="c-num" id="cMin">00</span><span class="c-lbl">Minutos</span></div>
-        <div class="c-item"><span class="c-num" id="cSeg">00</span><span class="c-lbl">Segundos</span></div>
-      </div>
-      <p class="conteo-fin oculto" id="conteoFin">¡Hoy es el gran día! 💙💗</p>
-    </section>
-
-    <!-- ---------- DETALLES ---------- -->
-    <section class="seccion rev">
-      <p class="eyebrow">Te esperamos</p>
-      <h2 class="titulo-seccion">Detalles del evento</h2>
-
-      <div class="detalles">
-        <article class="detalle">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/></svg>
-          <h3>Fecha</h3>
-          <p class="d-grande">Domingo</p>
-          <p>10 de enero de 2027</p>
-        </article>
-        <article class="detalle">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
-          <h3>Hora</h3>
-          <p class="d-grande">3:00 p. m.</p>
-          <p>Hora de llegada</p>
-        </article>
-        <article class="detalle detalle-ancho">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg>
-          <h3>Lugar</h3>
-          <p class="d-grande" id="lugarNombre">Por anunciar</p>
-          <p id="lugarDireccion">La ubicación del evento se compartirá muy pronto.</p>
-          <a id="lugarMapa" class="btn btn-linea oculto" href="#" target="_blank" rel="noopener">Ver ubicación</a>
-        </article>
-      </div>
-
-    </section>
-
-    <!-- ---------- DINÁMICA: ¿NIÑO O NIÑA? ---------- -->
-    <section id="dinamica" class="seccion seccion-dinamica rev">
-      <p class="eyebrow">Dinámica</p>
-      <h2 class="titulo-seccion">¿Cuál es tu predicción?</h2>
-      <p class="seccion-texto">Elige tu equipo y descubre quién va ganando.</p>
-
-      <div class="equipos" id="equipos">
-        <button class="equipo equipo-nino" data-equipo="nino" type="button">
-          <img src="assets/globos/azul.webp" alt="" aria-hidden="true">
-          <span class="eq-nombre">Team Niño</span>
-          <span class="eq-sub">Creo que es niño</span>
-        </button>
-        <button class="equipo equipo-nina" data-equipo="nina" type="button">
-          <img src="assets/globos/rosa.webp" alt="" aria-hidden="true">
-          <span class="eq-nombre">Team Niña</span>
-          <span class="eq-sub">Creo que es niña</span>
-        </button>
-        <button class="equipo equipo-sorpresa" data-equipo="sorpresa" type="button">
-          <span class="eq-par" aria-hidden="true">
-            <img src="assets/globos/corazon-azul.webp" alt=""><img src="assets/globos/corazon-rosa.webp" alt="">
-          </span>
-          <span class="eq-textos">
-            <span class="eq-nombre">Que Dios nos sorprenda</span>
-            <span class="eq-sub">Lo que venga será bendición</span>
-          </span>
-        </button>
-      </div>
-
-      <!-- Marcador -->
-      <div class="marcador oculto" id="marcador" aria-live="polite">
-        <p class="m-lider" id="mLider">Cargando votos…</p>
-        <div class="m-barra" role="img" id="mBarra" aria-label="Votos">
-          <span class="m-azul" id="mAzul" style="width:50%"></span>
-          <span class="m-rosa" id="mRosa" style="width:50%"></span>
-        </div>
-        <div class="m-filas">
-          <span class="m-dato m-dato-azul"><b id="mNino">0</b> Team Niño · <i id="mNinoPct">0%</i></span>
-          <span class="m-dato m-dato-rosa"><i id="mNinaPct">0%</i> · Team Niña <b id="mNina">0</b></span>
-        </div>
-        <p class="m-sorpresa"><b id="mSorpresa">0</b> dejan que Dios sorprenda</p>
-      </div>
-
-      <!-- Qué llevar (aparece al votar) -->
-      <div class="llevar oculto" id="llevar">
-        <p class="eyebrow" id="llevarEquipo">Team Niño</p>
-        <h3 class="llevar-titulo">Tu regalo para el bebé</h3>
-        <div class="llevar-item" id="llevarItem">
-          <span class="llevar-icono" id="llevarIcono"></span>
-          <div>
-            <p class="llevar-que" id="llevarQue">Pampers (pañales)</p>
-            <p class="llevar-nota" id="llevarNota">Si apuestas por niño, trae pañales.</p>
-          </div>
-        </div>
-        <p class="llevar-extra" id="llevarExtra">
-          ✨ Y si dejas que Dios sorprenda, trae un <b>regalito sorpresa en colores neutrales</b>.
-        </p>
-        <button class="btn-texto" id="btnCambiarVoto" type="button">Cambiar mi predicción</button>
-      </div>
-    </section>
-
-    <!-- Todo lo de abajo se desbloquea al elegir un team -->
-    <div id="contenidoBloqueado" class="bloqueado">
-
-    <!-- ---------- CÓDIGO DE VESTIMENTA ---------- -->
-    <section class="seccion rev">
-      <p class="eyebrow">Código de vestimenta</p>
-      <h2 class="titulo-seccion">Viste de blanco</h2>
-      <p class="seccion-texto">y añade un toque de color según tu apuesta</p>
-
-      <div class="vestimenta">
-        <div class="vest vest-nino" data-equipo="nino">
-          <span class="vest-circulo"><span class="vest-toque"></span></span>
-          <p class="vest-nombre">Blanco + azul</p>
-          <p class="vest-sub">si apuestas por niño</p>
-        </div>
-        <div class="vest vest-nina" data-equipo="nina">
-          <span class="vest-circulo"><span class="vest-toque"></span></span>
-          <p class="vest-nombre">Blanco + rosado</p>
-          <p class="vest-sub">si apuestas por niña</p>
-        </div>
-      </div>
-      <p class="vest-tuyo oculto" id="vestTuyo"></p>
-    </section>
-
-    <!-- ---------- CONFIRMAR ASISTENCIA ---------- -->
-    <section id="confirmar" class="seccion rev">
-      <p class="eyebrow">Tu presencia es nuestro mejor regalo</p>
-      <h2 class="titulo-seccion">Confirma tu asistencia</h2>
-      <p class="nota-cupo">
-        Con mucho cariño, les pedimos respetar el cupo indicado en su invitación.
-        Por motivos de organización y espacio, solo podrán asistir las personas incluidas en ella.
-        <span>¡Gracias por su comprensión!</span>
-      </p>
-
-      <div class="rsvp-simple">
-        <div class="rsvp-campos">
-          <label class="campo">
-            <span class="campo-lbl">Tu nombre</span>
-            <input type="text" id="rsvpNombre" placeholder="Nombre y apellido" autocomplete="name">
-          </label>
-          <div class="campo">
-            <span class="campo-lbl">¿Cuántas personas asistirán?</span>
-            <div class="contador">
-              <button type="button" class="ct-btn" id="ctMenos" aria-label="Menos">−</button>
-              <input type="number" id="rsvpCantidad" value="1" min="1" max="10" inputmode="numeric" aria-label="Cantidad de personas">
-              <button type="button" class="ct-btn" id="ctMas" aria-label="Más">+</button>
+        <!-- Hero Section -->
+        <div class="hero-section" data-butterflies="2">
+            <img class="hero-bg" src="foto0.jpg" alt="Portada XV años de Crismery Rijo">
+            <div class="hero-overlay"></div>
+            <div class="top-garland">
+                <img src="separador-flores.png" alt="">
             </div>
-          </div>
-          <p class="rsvp-estado" id="rsvpEstado" role="status"></p>
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="date date-hidden" aria-hidden="true">16.01.2027</div>
+                    <p class="hero-kicker">Mis XV Años</p>
+                    <h1 class="names">Crismery Rijo</h1>
+                    <p class="hero-frase">Quince primaveras han florecido en mi vida,<br>y hoy quiero celebrarlas contigo.</p>
+                    <div class="scroll-indicator">
+                        <div class="scroll-mouse">
+                            <div class="scroll-wheel"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
-        <span class="rsvp-icono" aria-hidden="true">
-          <svg viewBox="0 0 48 48"><rect x="7" y="14" width="34" height="24" rx="3"/><path d="m8 16 16 12 16-12"/><path d="M24 11.5s-3.6-2.3-3.6-4.6a1.9 1.9 0 0 1 3.6-.8 1.9 1.9 0 0 1 3.6.8c0 2.3-3.6 4.6-3.6 4.6Z"/></svg>
-        </span>
-        <button class="btn btn-lleno btn-wa" type="button" id="rsvpEnviar">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.7L4 20Z"/><path d="M9 9.5c.3 1.6 2 3.6 3.9 4.4.6.3 1.3-.4 1.6-.9l1.3.7c-.1.9-1 1.8-2 1.7-2.7-.3-5.5-3.1-5.8-5.8-.1-1 .8-1.9 1.7-2l.7 1.3c-.5.3-1.2 1-.9 1.6"/></svg>
-          Confirmar asistencia
-        </button>
-      </div>
-    </section>
 
-    <footer class="pie">
-      <p class="pie-firma">Con amor,</p>
-      <p class="portada-baby">Baby Torres Rosario</p>
-      <p class="pie-corazones"><span class="t-azul">♥</span> <span class="t-rosa">♥</span></p>
-    </footer>
-    </div>
-  </main>
+        <!-- Content -->
+        <div class="content">
+        <div class="section-divider">
+            <img src="separador-flores.png" alt="">
+        </div>
+        <!-- Countdown -->
+        <section class="countdown-section" data-butterflies="1">
+            <h2 class="section-title">Faltan</h2>
+            <div class="countdown-container">
+                <div class="countdown-item">
+                    <div class="countdown-number" id="days">00</div>
+                    <div class="countdown-label">DÍAS</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-number" id="hours">00</div>
+                    <div class="countdown-label">HORAS</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-number" id="minutes">00</div>
+                    <div class="countdown-label">MINUTOS</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-number" id="seconds">00</div>
+                    <div class="countdown-label">SEGUNDOS</div>
+                </div>
+            </div>
+        </section>
 
-  <!-- Capa para globos que suben al votar -->
-  <div class="lluvia-globos" id="lluviaGlobos" aria-hidden="true"></div>
+        <!-- Fecha y Lugar -->
+        <div class="section-divider">
+            <img src="separador-flores.png" alt="">
+        </div>
+        <section class="events-section" data-butterflies="2">
+            <div class="events-container events-container-single">
+                <!-- Fiesta de XV -->
+                <div class="event-card">
+                    <div class="event-icon modern-icon tiara-icon">
+                        <img src="icono-corona.png" alt="Corona dorada" class="icon-img">
+                    </div>
+                    <h3 class="event-title">Fiesta de XV Años</h3>
+                    <div class="event-details">
+                        <h4>Día</h4>
+                        <p>Sábado 16 de Enero · 3:00 p.m.</p>
+                        <p class="event-punctuality">Te esperamos puntual para disfrutar cada momento</p>
+                    </div>
+                    <div class="event-details">
+                        <h4>Lugar</h4>
+                        <p class="event-address">Toca el botón para ver la ubicación exacta en el mapa</p>
+                    </div>
+                    <button class="btn-wedding" onclick="openLocation('reception')">¿Cómo llegar?</button>
+                </div>
+            </div>
+        </section>
 
-  <!-- Aviso sutil si intentan seguir sin elegir team -->
-  <div class="aviso-elegir" id="avisoElegir" role="status">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg>
-    Elige tu team para continuar
-  </div>
+        <!-- Photo Gallery -->
+        <div class="section-divider">
+            <img src="separador-flores.png" alt="">
+        </div>
+        <section class="gallery-section" data-butterflies="3">
+            <div class="gallery-container">
+                <h2 class="section-title">Retratos de mis 15 Años</h2>
+                <p class="section-subtitle">Cada foto guarda un pedacito de esta historia que hoy florece</p>
+                
+                <div class="camera-icon modern-icon">
+                    <svg width="70" height="70" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="6" y="18" width="52" height="36" rx="6" fill="#A95F73"/>
+                        <rect x="24" y="10" width="16" height="10" rx="2" fill="#A95F73"/>
+                        <circle cx="32" cy="36" r="11" fill="#FFF9F2"/>
+                        <circle cx="32" cy="36" r="6" fill="#A95F73"/>
+                        <circle cx="48" cy="26" r="2.5" fill="#FFF9F2"/>
+                    </svg>
+                </div>
+                <!-- Carrusel -->
+                <div class="carousel-container">
+                  <button class="carousel-btn carousel-prev" id="prevBtn" aria-label="Foto anterior">‹</button>
+                  <div class="carousel-track-container">
+                    <div class="carousel-track" id="carouselTrack">
+                      <div class="carousel-item">
+                        <img class="framed-photo" src="foto1.jpg" alt="Foto 1 de los XV años de Crismery" style="object-position:center 22%">
+                      </div>
+                      <div class="carousel-item">
+                        <img class="framed-photo" src="foto2.jpg" alt="Foto 2 de los XV años de Crismery" style="object-position:68% 62%">
+                      </div>
+                      <div class="carousel-item">
+                        <img class="framed-photo" src="foto3.jpg" alt="Foto 3 de los XV años de Crismery" style="object-position:84% 50%">
+                      </div>
+                      <div class="carousel-item">
+                        <img class="framed-photo" src="foto4.jpg" alt="Foto 4 de los XV años de Crismery" style="object-position:45% 62%">
+                      </div>
+                    </div>
+                  </div>
+                  <button class="carousel-btn carousel-next" id="nextBtn" aria-label="Foto siguiente">›</button>
+                </div>
 
-  <!-- Botón flotante de música -->
-  <button id="btnMusica" class="btn-musica" type="button" aria-label="Pausar música">
-    <svg class="ic-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg>
-    <svg class="ic-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/><path d="M3 3l18 18"/></svg>
-  </button>
+                <div class="carousel-counter">
+                  <span id="currentSlide">1</span> / <span id="totalSlides">4</span> fotos
+                </div>
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/canvas-confetti/1.9.3/confetti.browser.min.js"></script>
-  <script src="script.js"></script>
+            </div>
+        </section>
+
+        <!-- Party Information -->
+        <div class="section-divider">
+            <img src="separador-flores.png" alt="">
+        </div>
+        <section class="party-section" data-butterflies="3">
+            <div class="party-container">
+                <h2 class="section-title">Detalles</h2>
+                <p class="section-subtitle">Hagamos juntos una fiesta épica. Aquí algunos detalles a tener en cuenta.</p>
+
+                <div class="party-grid">
+                    <div class="party-card">
+                        <div class="party-icon modern-icon bowtie-icon">
+                            <img src="icono-vestimenta.png" alt="Vestido y traje" class="icon-img">
+                        </div>
+                        <h3>Código de Vestimenta</h3>
+                        <button class="btn-wedding" onclick="showDressCode()">Ver más</button>
+                    </div>
+
+                    <div class="party-card">
+                        <div class="party-icon modern-icon">
+                            <svg width="70" height="70" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="6" y="18" width="52" height="36" rx="6" fill="#A95F73"/>
+                                <rect x="24" y="10" width="16" height="10" rx="2" fill="#A95F73"/>
+                                <circle cx="32" cy="36" r="11" fill="#FFF9F2"/>
+                                <circle cx="32" cy="36" r="6" fill="#A95F73"/>
+                                <circle cx="48" cy="26" r="2.5" fill="#FFF9F2"/>
+                            </svg>
+                        </div>
+                        <h3>Comparte tus Fotos</h3>
+                        <p>Ayúdanos a capturar cada momento, sube las fotos que tomes durante la fiesta.</p>
+                        <button class="btn-wedding" onclick="sharePhotos()">Subir Fotos</button>
+                    </div>
+
+                    <div class="party-card">
+                        <div class="party-icon modern-icon">
+                            <img src="icono-sin-ninos.png" alt="Silueta de un niño con un globo" class="icon-img nino-icon">
+                        </div>
+                        <h3>Celebración sin Niños</h3>
+                        <p>Amamos a los pequeños de la casa, pero con mucho cariño les pedimos que esta celebración sea solo para jóvenes y adultos. ¡Gracias por su comprensión!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gifts -->
+        <div class="section-divider">
+            <img src="separador-flores.png" alt="">
+        </div>
+        <section class="gifts-section" data-butterflies="2">
+            <div class="gifts-container">
+                <h2 class="section-title">Regalos</h2>
+                <div class="gift-icon modern-icon">
+                    <img src="icono-regalo.png" alt="Regalo" class="icon-img">
+                </div>
+                <p class="section-subtitle">Tu presencia es mi regalo más especial. Si además deseas tener un detalle conmigo, puedes elegir el que nazca de tu corazón.</p>
+
+                <button class="btn-wedding" id="giftBtn" onclick="toggleGifts()" aria-expanded="false" aria-controls="giftMore">Ver más</button>
+
+                <div class="gift-more" id="giftMore" hidden>
+                <div class="gift-inline">
+                    <div class="gift-opt">
+                        <svg width="44" height="44" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                            <rect x="5" y="12" width="38" height="26" rx="3" fill="#F8E1E7" stroke="#A95F73" stroke-width="2"/>
+                            <path d="M5 14l19 13 19-13" stroke="#A95F73" stroke-width="2" stroke-linejoin="round" fill="none"/>
+                            <path d="M24 31c-2.6-2-5-3.6-5-6a2.6 2.6 0 0 1 5-1 2.6 2.6 0 0 1 5 1c0 2.4-2.4 4-5 6z" fill="#D98FA3"/>
+                        </svg>
+                        <h3>Lluvia de Sobres</h3>
+                        <p>Un sobre con tus buenos deseos</p>
+                    </div>
+                    <span class="gift-or">o</span>
+                    <div class="gift-opt">
+                        <img src="icono-regalo.png" alt="" width="44" height="44">
+                        <h3>Un Obsequio</h3>
+                        <p>Un detalle de tu elección</p>
+                    </div>
+                </div>
+                <p class="gift-note">Ambos serán recibidos con todo mi cariño el día de la fiesta.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- RSVP -->
+        <div class="section-divider">
+            <img src="separador-flores.png" alt="">
+        </div>
+        <section class="rsvp-section" data-butterflies="1">
+            <div class="rsvp-container">
+                <h2 class="section-title">Confirma tu Asistencia</h2>
+                <p class="section-subtitle">Por favor confírmanos tu asistencia lo antes posible</p>
+                
+                <div class="whatsapp-icon modern-icon">
+                    <svg width="80" height="80" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="8" y="4" width="32" height="40" rx="3" fill="#A95F73"/>
+                        <path d="M28 4v9a3 3 0 0 0 3 3h9" fill="#3A2A1C"/>
+                        <rect x="14" y="20" width="20" height="2.4" rx="1.2" fill="#fff"/>
+                        <rect x="14" y="26" width="20" height="2.4" rx="1.2" fill="#fff"/>
+                        <rect x="14" y="32" width="13" height="2.4" rx="1.2" fill="#fff"/>
+                        <circle cx="34" cy="34" r="8" fill="#fff"/>
+                        <path d="M30.5 34l2.3 2.3 4.3-4.6" stroke="#A95F73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                    </svg>
+                </div>
+
+                <button class="btn-wedding" onclick="confirmAttendance()">Confirmar Asistencia</button>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <div class="section-divider">
+            <img src="separador-flores.png" alt="">
+        </div>
+        <footer class="footer" data-butterflies="1">
+            <div class="footer-content">
+                <p>Con cariño,</p>
+                <h3>Crismery Rijo</h3>
+                <p class="footer-date">16 de Enero, 2027</p>
+            </div>
+        </footer>
+        </div>
+
+        <!-- Modal Dress Code -->
+        <div id="dresscodeModal" class="modal-overlay" onclick="closeDressCodeModal(event)">
+            <div class="dresscode-modal" onclick="event.stopPropagation()">
+                <button class="modal-close" onclick="closeDressCodeModal()" aria-label="Cerrar">&times;</button>
+                <h2 class="modal-title-dark">Código de Vestimenta</h2>
+                <p class="modal-kicker">Colores Pasteles</p>
+                <p class="modal-text-dark">Acompáñame vistiendo tonos suaves y delicados</p>
+                <div class="dresscode-colors pastel-colors">
+                    <span class="color-dot ok" style="background:#C9B6E4;" title="Lila"></span>
+                    <span class="color-dot ok" style="background:#F4B6C2;" title="Rosa"></span>
+                    <span class="color-dot ok" style="background:#B5D3EE;" title="Azul cielo"></span>
+                    <span class="color-dot ok" style="background:#BFE3C0;" title="Verde menta"></span>
+                    <span class="color-dot ok" style="background:#F6EDA6;" title="Amarillo suave"></span>
+                    <span class="color-dot ok" style="background:#F9CDA5;" title="Durazno"></span>
+                </div>
+                <img class="dresscode-photo" src="vestimenta-pasteles.jpg" alt="Ejemplos de vestimenta en colores pasteles" loading="lazy">
+            </div>
+        </div>
+
+
+        <!-- Toast notification -->
+        <div id="toast" class="toast">
+            <div id="toastContent"></div>
+        </div>
+
+        <script>
+        (function() {
+            try {
+                if ('caches' in window) {
+                    caches.keys().then(keys => keys.forEach(k => caches.delete(k))).catch(() => {});
+                }
+                if ('serviceWorker' in navigator) {
+                    navigator.serviceWorker.getRegistrations().then(regs => regs.forEach(r => r.unregister())).catch(() => {});
+                }
+            } catch(e) {}
+        })();
+        </script>
+        <script src="JAVAB.js?v=30" defer></script>
 </body>
 </html>
