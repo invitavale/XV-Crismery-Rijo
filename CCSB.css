@@ -2208,3 +2208,11 @@ html.intro-done .hero-text > .scroll-indicator { animation: hero-entra 1.6s ease
     .section-title.title-shine { animation: none !important; color: #A95F73; background: none; }
     .scroll-progress { display: none; }
 }
+
+.exclusive-note {
+    display: inline-block; margin: 0.25rem auto 0.75rem; padding: 0.45rem 1rem;
+    border-radius: 14px; background: rgba(244,182,194,0.16);
+    border: 1px solid rgba(244,182,194,0.55);
+    color: #F8D3DB; font-size: 0.9rem; line-height: 1.4;
+}
+.exclusive-note strong { color: #F4B6C2; }
